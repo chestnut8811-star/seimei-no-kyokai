@@ -1,7 +1,7 @@
 // 公開版を、電波がなくても開けるようにする。通信できれば新しい版を出し、できないときと、4秒待っても届かないときは、前に開いた版を出す
 //   同じ住所（github.io）に置いた、ほかのアプリの控えには触れない
 'use strict';
-const HEAD = 'seimei-no-kyokai-', NAME = HEAD + 'ver02.00-ace661e7', TOP = new URL(self.registration.scope);
+const HEAD = 'seimei-no-kyokai-', NAME = HEAD + 'ver02.02-a0f0c1f1', TOP = new URL(self.registration.scope);
 const FILES = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => e.waitUntil(
